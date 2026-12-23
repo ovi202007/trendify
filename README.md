@@ -1,2 +1,2 @@
 # trendify
-My Online shopping  Website 
+My Online shopping  Website
